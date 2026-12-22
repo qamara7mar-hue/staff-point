@@ -28,7 +28,8 @@ POINTS_ACTIVE_HOUR = 30    # لكل ساعة تفاعل (صوتي + كتابي)
 
 DISBOARD_ID = 302050872383242240
 
-db = sqlite3.connect(os.getenv("DB_PATH", "admin_points.db"))
+DB_DIR = os.getenv("RAILWAY_VOLUME_MOUNT_PATH", ".")
+db = sqlite3.connect(os.path.join(DB_DIR, "admin_points.db"))
 db.row_factory = sqlite3.Row
 db.executescript("""
 CREATE TABLE IF NOT EXISTS stats(
