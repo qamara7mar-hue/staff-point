@@ -20,7 +20,7 @@ TICKET_PREFIX = "ticket"   # أو أي روم يبدأ اسمه بهذه الك�
 PUBLISH_CHANNEL_ID = 1584717763140911284     # روم إثبات النشر (اختياري، 0 = إيقاف)
 
 # النقاط
-POINTS_MESSAGE = 10         # لكل رسالة (بفاصل 5 ثوانٍ لمنع السبام)
+POINTS_MESSAGE = 1        # لكل رسالة (بفاصل 5 ثوانٍ لمنع السبام)
 POINTS_TICKET = 30         # لكل تكت
 POINTS_PUBLISH = 15        # لكل نشر للسيرفر
 POINTS_ACTIVE_HOUR = 30    # لكل ساعة تفاعل (صوتي + كتابي)
